@@ -31,7 +31,10 @@
   function show() {
     const format = new Intl.NumberFormat(document.documentElement.lang);
     for (const [id, value] of values) {
-      document.getElementById(id).textContent = format.format(value);
+      const field = document.getElementById(id);
+      field.textContent = format.format(value);
+      const label = value === 1 ? id + "One" : id;
+      field.nextElementSibling.textContent = window.TiiI18n.t[label];
     }
   }
   document.addEventListener('tii-lang', show);
