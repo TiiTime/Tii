@@ -2,7 +2,7 @@
   const COPY = {
     de: {
       mic: "Vom Headset zum Tischmikrofon per Tastenkürzel. Der Spielton bleibt im Headset, bis du auch die Ausgabe wechselst.",
-      setup: "Einrichtung & Hinweise", download: "Für Windows herunterladen", soundOn: "Ton an", soundOff: "Ton aus",
+      stats: "Webstatistik · GoatCounter", setup: "Einrichtung & Hinweise", download: "Für Windows herunterladen", soundOn: "Ton an", soundOff: "Ton aus",
       input: "Mikrofon wechseln", output: "Ausgabe wechseln", more: "Weitere Tools ↓",
       title: "Tii — Mic Switcher, BraveSaver, Glossa & TikTube",
       desc: "Mic Switcher wechselt Mikrofon und Ausgabe per Hotkey. BraveSaver parkt tote Tabs. Glossa übersetzt per Hover. TikTube spielt YouTube Shorts und TikTok in einem Fenster. Von Tii.",
@@ -45,7 +45,7 @@
     },
     en: {
       mic: "Switch from your headset mic to your desk mic with one shortcut. Keep game audio in your headset until you switch outputs, too.",
-      setup: "Setup & release info", download: "Download for Windows", soundOn: "Sound on", soundOff: "Sound off",
+      stats: "Web analytics · GoatCounter", setup: "Setup & release info", download: "Download for Windows", soundOn: "Sound on", soundOff: "Sound off",
       input: "Switch microphones", output: "Switch outputs", more: "More tools ↓",
       title: "Tii — Mic Switcher, BraveSaver, Glossa & TikTube",
       desc: "Mic Switcher — Windows audio hotkeys. BraveSaver parks idle tabs. Glossa translates on hover. TikTube plays YouTube Shorts and TikTok in one window. By Tii.",

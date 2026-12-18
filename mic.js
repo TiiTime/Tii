@@ -2,7 +2,7 @@
   const film = document.querySelector('#mic video');
   const sound = document.querySelector('#ms-sound');
   const live = location.origin === 'https://tiitime.github.io' && location.pathname.startsWith('/Tii/');
-  const counter = ''; // Private GoatCounter site code, never an API token
+  const counter = 'tiitime';
   function refresh(){
     sound.textContent = film.muted ? window.TiiI18n.t.soundOn : window.TiiI18n.t.soundOff;
     sound.setAttribute('aria-pressed',String(!film.muted));
