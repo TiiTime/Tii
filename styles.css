@@ -162,6 +162,8 @@ footer {
 .lang-btn:focus-visible {
   color: var(--paper);
 }
+.fx-toggle {
+  min-height:44px;
   padding: 0 0.75rem;
   border: 1px solid var(--line);
   background: transparent;
