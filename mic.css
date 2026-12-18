@@ -36,3 +36,9 @@ nav a:first-child{color:var(--mint)}
 @media(max-width:520px){.ms-get{width:100%;justify-content:center}.ms-meta{justify-content:center}.ms-id small{font-size:.64rem}.ms-caption{font-size:.66rem}.ms-copy{font-size:1rem}.ms-key{font-size:.68rem}.top-right{gap:8px}.top{gap:6px}.ms-id{gap:9px}.ms-keys{flex-direction:column;align-items:flex-start}}
 .ms-get[hidden]{display:none}
 .ms-info{display:inline-block;margin-top:12px;color:#b9d1cf;font-size:.83rem;text-underline-offset:3px}
+
+.ms-stats{display:flex;align-items:center;justify-content:center;gap:clamp(12px,2vw,28px);margin-top:12px;padding:16px 0;border-top:1px solid var(--line);font:500 clamp(.74rem,1.3vw,.91rem) var(--body);color:#c3c6d0;flex-wrap:wrap}
+.ms-stats div{display:flex;align-items:center;gap:7px}
+.ms-stats strong{font:500 1.15em var(--mono);color:#fff;font-variant-numeric:tabular-nums}
+.ms-stats svg{width:1.28em;height:1.28em;fill:none;stroke:var(--mint);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ms-stats div+div svg{stroke:#ffa568}

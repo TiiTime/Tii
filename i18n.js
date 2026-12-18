@@ -1,6 +1,7 @@
 (() => {
   const COPY = {
     de: {
+      visits: "Besuche", downloads: "Downloads",
       mic: "Vom Headset zum Tischmikrofon per Tastenkürzel. Der Spielton bleibt im Headset, bis du auch die Ausgabe wechselst.",
       stats: "Webstatistik · GoatCounter", setup: "Einrichtung & Hinweise", download: "Für Windows herunterladen", soundOn: "Ton an", soundOff: "Ton aus",
       input: "Mikrofon wechseln", output: "Ausgabe wechseln", more: "Weitere Tools ↓",
@@ -38,12 +39,10 @@
       footerMeta: "Windows & Browser",
       lightboxAria: "Bildansicht",
       closeAria: "Schließen",
-      fxAria: "Animierten Hintergrund umschalten",
-      fxOn: "FX an",
-      fxOff: "FX aus",
       langGroup: "Sprache",
     },
     en: {
+      visits: "Visits", downloads: "Downloads",
       mic: "Switch from your headset mic to your desk mic with one shortcut. Keep game audio in your headset until you switch outputs, too.",
       stats: "Web analytics · GoatCounter", setup: "Setup & release info", download: "Download for Windows", soundOn: "Sound on", soundOff: "Sound off",
       input: "Switch microphones", output: "Switch outputs", more: "More tools ↓",
@@ -81,9 +80,6 @@
       footerMeta: "Windows & browser",
       lightboxAria: "Image view",
       closeAria: "Close",
-      fxAria: "Toggle animated background",
-      fxOn: "FX on",
-      fxOff: "FX off",
       langGroup: "Language",
     },
   };
